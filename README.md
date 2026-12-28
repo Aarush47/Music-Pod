@@ -1,58 +1,69 @@
+<div align="center">
+
 # Music Pod
 
-A beautifully designed, modern local music player built with React, Vite, and Capacitor. Designed for Android and tailored for a seamless, premium listening experience.
+**A local music player for Android with a classic click-wheel-era feel, built to stay smooth with 10,000+ songs.**
+
+<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+<img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
+<img src="https://img.shields.io/badge/Capacitor-119EFF?style=flat-square&logo=capacitor&logoColor=white" alt="Capacitor" />
+<img src="https://img.shields.io/badge/Android-34A853?style=flat-square&logo=android&logoColor=white" alt="Android" />
+
+[Download APK](https://github.com/Aarush47/Music-Pod/releases/latest) · [Features](#features) · [Development](#development)
+
+<img src="./screenshots/home.png" width="23%" alt="Home screen" />
+<img src="./screenshots/menu.png" width="23%" alt="Menu" />
+<img src="./screenshots/now_playing.png" width="23%" alt="Now playing" />
+<img src="./screenshots/cover_flow.png" width="23%" alt="Cover Flow" />
+
+</div>
+
+---
 
 ## Features
 
-- 🎵 **Local Music Playback**: Scans and plays all your local audio files directly from your device.
-- 🎨 **Cover Flow**: A stunning, fluid 3D Cover Flow view to browse your albums visually.
-- 🌑 **Premium Themes**: Includes high-end, professional themes like Classic Silver and Space Black.
-- 🎛️ **Audio Crossfade**: Seamlessly transition between tracks for uninterrupted listening.
-- 📂 **Full Library Management**: Browse your music by Songs, Albums, Artists, Genres, or Playlists.
-- ⚡ **Optimized for 10k+ Songs**: Uses a virtualized list architecture to smoothly handle massive libraries without lag.
+- **Plays your own files.** Scans and plays the audio already on your device.
+- **Cover Flow.** Browse albums in a fluid 3D view.
+- **Crossfade.** Adjustable blending between tracks, built on the Web Audio API.
+- **Full library.** Songs, albums, artists, genres and playlists, with shuffle and repeat.
+- **Tag editing.** Change title, artist, album, genre and lyrics.
+- **Two themes.** Classic Silver and Space Black.
+- **Built for big libraries.** Lists are virtualized, so only visible rows are rendered.
 
-## Screenshots
+## Install
 
-<div align="center">
-  <img src="./screenshots/home.png" width="23%" />
-  <img src="./screenshots/menu.png" width="23%" />
-  <img src="./screenshots/now_playing.png" width="23%" />
-  <img src="./screenshots/cover_flow.png" width="23%" />
-</div>
+Download `MusicPod-latest.apk` from the [latest release](https://github.com/Aarush47/Music-Pod/releases/latest) and open it on your Android device. You may need to allow installs from unknown sources.
 
-## Download & Install
+## Development
 
-You can download the latest compiled Android APK directly from the [Releases](https://github.com/Aarush47/Music-Pod/releases) section (or from the `releases/` folder in this repository) and install it on your Android device.
+You need Node.js, plus Android Studio for device builds.
 
-## Tech Stack
+```bash
+git clone https://github.com/Aarush47/Music-Pod.git
+cd Music-Pod
+npm install
+npm run dev        # run in the browser
+npm run android    # build, sync and run on Android
+```
 
-- **Frontend**: React + TypeScript + Vite
-- **Mobile Runtime**: Ionic Capacitor (Android)
-- **Styling**: Tailwind CSS + Custom CSS Variables
-- **Audio Processing**: Web Audio API
+## Tech stack
 
-## Getting Started (Development)
-
-To run this project locally and build it yourself:
-
-1. **Install dependencies**:
-   ```bash
-   npm install
-   ```
-2. **Run in browser**:
-   ```bash
-   npm run dev
-   ```
-3. **Build and sync for Android**:
-   ```bash
-   npm run build
-   npx cap sync android
-   ```
-4. **Deploy to Android Emulator or Device**:
-   ```bash
-   npx cap run android
-   ```
+| Layer | Technology |
+|---|---|
+| UI | React, TypeScript, Tailwind CSS, Motion |
+| Mobile runtime | Capacitor |
+| Audio | Web Audio API, `music-metadata-browser` |
+| Performance | TanStack Virtual |
 
 ## License
 
-MIT License. Feel free to fork, modify, and distribute.
+MIT. Third-party credits are in [ATTRIBUTIONS.md](ATTRIBUTIONS.md).
+
+---
+
+<div align="center">
+
+Built by [Aarush Yadav](https://github.com/Aarush47) · [Portfolio](https://aaarushyadav.me)
+
+</div>
